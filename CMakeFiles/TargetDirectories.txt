@@ -1,0 +1,3 @@
+/Users/leonardoalbano/Documents/HeimdallScan/build/CMakeFiles/heimdall_scan.dir
+/Users/leonardoalbano/Documents/HeimdallScan/build/CMakeFiles/edit_cache.dir
+/Users/leonardoalbano/Documents/HeimdallScan/build/CMakeFiles/rebuild_cache.dir
